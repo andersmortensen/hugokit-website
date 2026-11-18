@@ -61,9 +61,9 @@ Enhver anden emoji må bruges frit i prosa, når den rammer noget præcist – m
 
 ### Scope og sikkerhed
 
-- Commit hele working tree, ikke kun de filer opgaven rørte – GitHub er backup, ikke code review
-- Navngiv rollback og vent på et ja før slet, overskriv, migrér, commit, push, deploy eller send
-- Commit og push kun når du bliver bedt om det
+- Commit hele working tree, ikke kun de filer opgaven rørte – GitHub er backup, ikke code review. Filer en anden session har skrevet, committes ikke uden at spørge
+- Navngiv rollback og vent på et ja før slet, overskriv, migrér, deploy eller send
+- Commit og push løbende efter hvert lukket stykke arbejde – én linje siger hvad der skete (3/10 2026)
 - Gendan kendt-god tilstand først når din egen ændring regresserer
 - Match indsats til blast radius, og åbn ikke-trivielt arbejde med én linjes risikovurdering
 - Navngiv hvad der stadig taler den gamle kontrakt før du kalder en ændring sikker
@@ -97,7 +97,7 @@ Enhver anden emoji må bruges frit i prosa, når den rammer noget præcist – m
 
 ### Miljø
 
-- På Anders' Mac (Claude Code, lokal Codex) virker git og builds direkte: read-only git frit, commit og push først efter et ja – og så udført direkte, ingen copy-paste-blok
+- På Anders' Mac (Claude Code, lokal Codex) virker git og builds direkte: commit og push løbende, ingen copy-paste-blok
 - I en Linux-sandbox (Cowork, cloud-agenter): oversæt altid mellem sandbox-stier og filværktøjernes stier
 - Kør aldrig git i dette repo fra en Linux-sandbox, heller ikke `git status` – sandboxen efterlader en `.git/index.lock` den ikke kan fjerne igen
 - Skal noget committes fra en sandbox: lever én copy-paste terminal-blok der starter med `rm -f .git/index.lock`
