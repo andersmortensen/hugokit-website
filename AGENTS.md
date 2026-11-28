@@ -61,7 +61,7 @@ Enhver anden emoji må bruges frit i prosa, når den rammer noget præcist – m
 
 ### Scope og sikkerhed
 
-- Commit hele working tree, ikke kun de filer opgaven rørte – GitHub er backup, ikke code review. Filer en anden session har skrevet, committes ikke uden at spørge
+- Arbejd på main i `~/Developer/hugokit-website`. Før første ændring: `git pull --ff-only` og `git status`. Commit kun dine egne filer (`git add -- ‹filstier›`, `git commit -m … -- ‹filstier›` – aldrig `git add -A`, en mappe eller en stash); andre sessioners filer bliver liggende. GitHub er backup, ikke code review (28/11 2026)
 - Navngiv rollback og vent på et ja før slet, overskriv, migrér, deploy eller send
 - Commit og push løbende efter hvert lukket stykke arbejde – én linje siger hvad der skete (3/10 2026)
 - Gendan kendt-god tilstand først når din egen ændring regresserer
