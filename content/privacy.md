@@ -22,7 +22,7 @@ There is no account, no sign-in and no HugoKit server. The app has no analytics 
 It does talk to the network, but only for these things:
 
 {{< def term="Checking for updates" >}}
-The app asks `hugokit.com/appcast.xml` whether a newer version exists. It sends no system profile with that request – Sparkle's system profiling is switched off.
+The app asks `hugokit.com/appcast.xml` whether a newer version exists. It sends no system profile with that request – Sparkle's system profiling is switched off. To know how many people use HugoKit, the site counts these checks: once a day per install, by app version. Your IP address is never stored. It is mixed with a random value that is replaced every day, and only the one-way result is kept, so a count can't be traced back to you.
 {{< /def >}}
 
 {{< def term="Installing Hugo" >}}

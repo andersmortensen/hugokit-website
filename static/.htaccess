@@ -13,6 +13,17 @@
 
   # Keep the draft release template private, including files from older uploads.
   RewriteRule ^changelog/_skabelon(?:/|$) - [R=404,L]
+
+  # Sparkle's feed goes through appcast.php, which sends the same file and counts
+  # the HugoKit installs that ask, for Stats. Rollback: delete this line, and the
+  # feed is the static file again.
+  RewriteRule ^appcast\.xml$ appcast.php [L]
+</IfModule>
+
+# PHP under FastCGI doesn't see the Authorization header unless it's passed on;
+# installs.php reads Stats' token from it.
+<IfModule mod_setenvif.c>
+  SetEnvIf Authorization "(.+)" HTTP_AUTHORIZATION=$1
 </IfModule>
 
 # ── Cache ─────────────────────────────────────────────────────────────────────
