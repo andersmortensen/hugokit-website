@@ -93,6 +93,11 @@ ignoreLogs = ['warning-goldmark-raw-html']
   requiresShort = 'macOS 26+'
   # GA4 measurement ID — gtag indsættes kun i production-builds (se head.html).
   googleAnalyticsID = 'G-5MFTKS6PH9'
+  # GoatCounter account code – the counter lives at https://<code>.goatcounter.com.
+  # It sets no cookies, so it counts every visit and every download_started
+  # whatever the reader answers in the banner; GA4 only reports readers who
+  # accept. Production builds only, like GA. Empty means no counter.
+  goatcounterCode = 'hugokit'
   # DMG'en hostes som asset på det offentlige repos releases (se RELEASING.md).
   # Kræver at hver release har en asset med det faste navn HugoKit.dmg.
   downloadURL = 'https://github.com/andersmortensen/hugokit/releases/latest/download/HugoKit.dmg'

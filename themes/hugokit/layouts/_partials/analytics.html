@@ -27,7 +27,22 @@
       faq_opened is back. It was removed on 2026-07-21 when the spec-sheet
       redesign dropped the disclosures; the v3 FAQ has ten <details> again.
 
+      download_started also goes to GoatCounter (below), which counts it for
+      every reader, not only those who accept GA's cookies. GoatCounter counts
+      a path once per visitor per eight hours, so its number is people who
+      started a download, while GA4's is downloads started. The other events
+      stay GA-only.
+
       Rollback: delete this file and its call in baseof.html. */}}
+{{- /* GoatCounter: a cookieless counter next to GA4 (10/12 2026). GA4 drops
+      every hit sent without consent, so on its own it only sees readers who
+      press Accept. GoatCounter stores nothing in the browser and keeps IP and
+      user agent in memory only, so it does not wait for the banner. Production
+      builds only, like GA. The owner skips it with #toggle-goatcounter once
+      per browser. */}}
+{{ if and hugo.IsProduction site.Params.goatcounterCode }}
+<script data-goatcounter="https://{{ site.Params.goatcounterCode }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{{ end }}
 <script>
   (function () {
     {{- /* Bare {{ }} in a JS context: Hugo's html/template itself emits a
@@ -40,6 +55,12 @@
     var track = function (name, params) {
       if (typeof gtag !== 'function') return;
       gtag('event', name, params || {});
+    };
+
+    var count = function (name, title) {
+      var gc = window.goatcounter;
+      if (!gc || typeof gc.count !== 'function') return;
+      gc.count({ path: name, title: title, event: true });
     };
 
     {{- /* Where on the page did the element sit? v3 classes first, the legacy
@@ -80,6 +101,7 @@
           app_version: VERSION,
           placement: placeOf(a)
         });
+        count('download_started', 'HugoKit.dmg');
         return;
       }
 
