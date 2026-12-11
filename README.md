@@ -46,9 +46,10 @@ start after 20px and 24px, and the image after 8px, or 12px on mobile.
 
 - The workflow and its product stories form one chapter. Shared spacing roles
   are `--section-space`, `--story-space` and `--detail-space`.
-- Product stories focus the original Preflight findings and deploy-target
-  screenshots with CSS crops. Each crop is a native button: click, Enter or
-  Space opens the original full image. Escape or Close returns focus to the
+- Product stories show the full Preflight findings and deploy-target captures
+  at the shared 70rem media width, preserving each image's original proportions.
+  Each image is a native button: click, Enter or Space opens the original
+  full image. Escape or Close returns focus to the
   trigger; Tab stays on the lightbox close control while it is open.
   These captures do not depict a file diff or deployment plan.
 - Six features with `highlight: true` appear first. Native “More features”

@@ -12,7 +12,7 @@ hero:
   # fallback (noscript) og som kilde til vinduesramme + skygge i videofilerne.
   screenshot: "/images/app/dashboard-light.webp"
   screenshotDark: "/images/app/dashboard-dark.webp"
-  alt: "HugoKit showing server controls, site health, content, build logs and publishing."
+  alt: "HugoKit showing server status, site health, content counts and publishing targets."
   video:
     lightMp4: "/video/hero-light.mp4"
     darkMp4: "/video/hero-dark.mp4"

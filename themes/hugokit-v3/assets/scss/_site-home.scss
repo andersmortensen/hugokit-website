@@ -35,14 +35,7 @@
 .v3-doc-links .feature-doc-ic, .v3-doc-links .feature-doc-kicker, .v3-doc-links .feature-doc-sep { display: none; }
 .v3-hugo-help { margin-top: 16px; font-size: 14px; }
 .v3-story .v3-media { margin-top: 36px; }
-.v3-story .v3-story-media { width: min(calc(100% - var(--site-gutter) * 2), 56rem); }
-/* Focus the original captures; the full image remains available in the lightbox. */
-.v3-shot-focus { display: block; position: relative; width: 100%; overflow: clip; padding: 0; border: 0; background: none; cursor: zoom-in; }
-.v3-shot-focus .mode-pic { position: absolute; }
-.v3-shot-focus--preflight { aspect-ratio: 1296 / 1020; }
-.v3-shot-focus--preflight .mode-pic { width: 165.432%; left: -32.716%; top: -21.961%; }
-.v3-shot-focus--publish { aspect-ratio: 1404 / 704; }
-.v3-shot-focus--publish .mode-pic { width: 152.707%; left: -43.590%; top: -29.545%; }
+.v3-shot-open { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
 .v3-story figcaption { justify-content: center; margin-top: 0; padding-inline: 20px; }
 .v3-feature-list { margin-top: 36px; }
 .v3-feature-detail { border-top: 1px solid var(--line); }

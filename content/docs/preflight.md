@@ -8,7 +8,7 @@ tags: [publishing, checks]
 
 A local Hugo build can look fine and still break after deployment. Preflight checks the paths, configuration and assets before every publish.
 
-{{< shot name="preflight" alt="HugoKit's preflight report: the pre-publish checks, with a fix offered as a red and green diff to approve." >}}
+{{< shot name="preflight" alt="The Preflight Check report showing eight uncommitted changes on main as Git information before publishing." >}}
 
 ## When it runs
 

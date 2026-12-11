@@ -43,7 +43,7 @@
         <p class="v3-section-lead">{{ $.RenderString .detail }}</p>
       </div>
       <figure class="v3-media v3-story-media">
-        <button class="v3-shot-focus v3-shot-focus--{{ .label | urlize }}" type="button" aria-label="Open full {{ .label | lower }} screenshot" aria-haspopup="dialog">
+        <button class="v3-shot-open" type="button" aria-label="Open full {{ .label | lower }} screenshot" aria-haspopup="dialog">
         {{ partial "shot.html" (dict "light" .screenshot "dark" .screenshotDark "alt" .alt) }}
         </button>
         <figcaption class="v3-doc-links">{{ partial "doc-links.html" .docs }}</figcaption>

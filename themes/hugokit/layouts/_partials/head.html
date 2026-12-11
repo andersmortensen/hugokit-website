@@ -478,7 +478,7 @@
         if (!box) build();
         lbImg.src = shot.currentSrc || shot.src;
         lbImg.alt = shot.alt || '';
-        lastFocus = shot.closest('.v3-shot-focus') || shot;
+        lastFocus = shot.closest('.v3-shot-open') || shot;
         box.classList.add('is-open');
         document.documentElement.style.overflow = 'hidden';
         closeBtn.focus();
@@ -487,7 +487,7 @@
       document.addEventListener('click', function (e) {
         var t = e.target;
         if (!t || !t.closest) return;
-        var trigger = t.closest('.v3-shot-focus');
+        var trigger = t.closest('.v3-shot-open');
         var shot = trigger ? trigger.querySelector('img.shot') : t.closest('img.shot');
         if (!shot || shot.closest('a')) return;
         e.preventDefault();

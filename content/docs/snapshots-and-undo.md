@@ -31,7 +31,7 @@ HugoKit records a per-file diff at the time of each write.
 
 Open **Snapshots** from the site's **⋯** menu and each entry unfolds file by file: additions green, removals red. Long diffs are truncated in the view; **Copy Diff** always gives you the whole thing.
 
-{{< shot name="snapshots" alt="The Snapshots sheet: a change unfolded file by file as a diff, additions in green and removals in red." >}}
+{{< shot name="snapshots" alt="The Snapshots sheet with a file diff expanded, showing an added description in green." >}}
 
 ## Undo works on two levels
 
